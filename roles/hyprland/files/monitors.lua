@@ -127,4 +127,12 @@ else
             vrr = monitor.vrr,
         })
     end
+
+    for _, workspace in ipairs(profile.workspaces) do
+        hl.workspace_rule({
+            workspace = tostring(workspace.id),
+            monitor = workspace.monitor,
+            default = workspace.default or false,
+        })
+    end
 end

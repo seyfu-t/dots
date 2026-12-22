@@ -88,6 +88,7 @@ set_all({
     CUDA_CACHE_PATH = paths.cache .. "/nv",
     PARALLEL_HOME = paths.config .. "/parallel",
     KERAS_HOME = paths.state .. "/keras",
+    DOCKER_CONFIG = paths.config .. "/docker",
 
     GRADLE_USER_HOME = paths.data .. "/gradle",
     CARGO_HOME = paths.data .. "/cargo",
@@ -102,6 +103,7 @@ set_all({
     PYTHON_HISTORY = paths.state .. "/python_history",
     PYTHONPYCACHEPREFIX = paths.cache .. "/python",
     PYTHONUSERBASE = paths.data .. "/python",
+    GOPATH = paths.data .. "/go",
 
     SCREENRC = paths.config .. "/screen/screenrc",
     SCREENDIR = paths.require_env("XDG_RUNTIME_DIR") .. "/screen",

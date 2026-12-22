@@ -20,7 +20,7 @@ pkg_aur:
 pkg_flatpak:
   - app.zen_browser.zen
   - com.github.tchx84.Flatseal
-  - eu.betterbird.Betterbird
+  - org.mozilla.thunderbird
   - com.discordapp.Discord
   - com.usebruno.Bruno
   - io.missioncenter.MissionCenter
